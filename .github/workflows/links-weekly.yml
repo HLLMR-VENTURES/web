@@ -21,11 +21,49 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci && npm run build
+      # github.com file pages and youtube.com video pages answer automated fetches with 429/503 or
+      # HTTP/2 errors (links-weekly failed on 2026-11-23 and 2026-11-30 only for those). So those
+      # two kinds are checked through the GitHub contents API and YouTube oEmbed here, and lychee
+      # skips them below. Everything else still goes through lychee.
+      - name: GitHub files and YouTube videos, checked through their APIs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: sites/silo/dist
+        run: |
+          set -uo pipefail
+          fail=0
+          gh_urls=$(grep -rhoE --include='*.html' "https://github\.com/HLLMR-VENTURES/[A-Za-z0-9._-]+/(blob|tree)/[^\"'<>[:space:]#?)]+" . | sort -u)
+          for u in $gh_urls; do
+            rest=${u#https://github.com/HLLMR-VENTURES/}
+            repo=${rest%%/*}; rest=${rest#*/}; rest=${rest#*/}
+            ref=${rest%%/*}; path=${rest#*/}
+            [ "$path" = "$ref" ] && path=""
+            if gh api "repos/HLLMR-VENTURES/$repo/contents/$path?ref=$ref" --silent; then
+              echo "ok   $u"
+            else
+              echo "FAIL $u"; fail=1
+            fi
+          done
+          yt_ids=$( { grep -rhoE --include='*.html' 'youtube\.com/(shorts/|watch\?v=)[A-Za-z0-9_-]{11}' . | grep -oE '[A-Za-z0-9_-]{11}$'
+                      grep -rhoE --include='*.html' 'data-vf-id="[A-Za-z0-9_-]{11}"' . | grep -oE '[A-Za-z0-9_-]{11}'; } | sort -u)
+          for id in $yt_ids; do
+            ok=0
+            for try in 1 2 3; do
+              if curl -sf -o /dev/null -m 20 --get --data-urlencode "url=https://www.youtube.com/watch?v=$id" -d format=json https://www.youtube.com/oembed; then ok=1; break; fi
+              sleep 5
+            done
+            if [ "$ok" = 1 ]; then echo "ok   youtube $id"; else echo "FAIL youtube $id"; fail=1; fi
+          done
+          echo "checked $(echo "$gh_urls" | grep -c .) GitHub file links and $(echo "$yt_ids" | grep -c .) YouTube videos"
+          exit $fail
       - uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        if: ${{ !cancelled() }}
         with:
           args: >-
             --no-progress --max-concurrency 4 --accept 200,206,429
             --root-dir ${{ github.workspace }}/sites/silo/dist
             --exclude "^https://silo\.hllmr\.com/"
+            --exclude "^https://github\.com/HLLMR-VENTURES/[^/]+/(blob|tree)/"
+            --exclude "^https://(www\.)?youtube\.com/(shorts/|watch\?)"
             "sites/silo/dist/**/*.html"
           fail: true
