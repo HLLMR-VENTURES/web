@@ -14,6 +14,8 @@ import conflicts from "../assets/videos/conflicts.jpg";
 import shareSet from "../assets/videos/share-set.jpg";
 import findProblemMod from "../assets/videos/find-problem-mod.jpg";
 import mpCheck from "../assets/videos/mp-check.jpg";
+import organizeUndo from "../assets/videos/organize-undo.jpg";
+import lastRun from "../assets/videos/last-run.jpg";
 
 export interface Video {
   /** YouTube video id. */
@@ -45,4 +47,6 @@ export const VIDEOS: Video[] = [
   { id: "sQ-QugiebJE", title: "Share your exact mod list with friends", thumb: shareSet, short: true, help: "collections" },
   { id: "14f7SuLtG5Q", title: "Find the mod that crashed FS25, by halves", thumb: findProblemMod, short: true, help: "guided-bisection" },
   { id: "VotfHpbL7F4", title: "Joining an FS25 server? Check your mods match first", thumb: mpCheck, short: true, help: "multiplayer" },
+  { id: "VQcAW6x-cqA", title: "Organize your mods folder, and undo it any time", thumb: organizeUndo, short: true, help: "curation" },
+  { id: "mvW8sMtDnz4", title: "Your FS25 crash log, read for you", thumb: lastRun, short: true, help: "crash-triage" },
 ];
