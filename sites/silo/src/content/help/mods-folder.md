@@ -11,15 +11,17 @@ By default FS25 reads `Documents\My Games\FarmingSimulator2025\mods`, but the ga
 
 ## Where to find it
 
-Open **Settings**, then **Mods folder**. The **Mods folder** card shows the folder Silo uses and where that choice came from: **FS25 default**, **Following FS25's setting** or **Chosen in Silo**, with "not available" added when the folder can't be reached. **Open folder** shows it in your file manager.
+Open **Settings**, then **Mods folder**. The **Mods folder** card shows the folder Silo uses and where that choice came from: **The game's default**, **Following the game's setting** or **Chosen in Silo**, with "not available" added when the folder can't be reached. **Open folder** shows it in your file manager.
 
 The **Game** card below it shows where Farming Simulator 25 is installed. If Silo can't find the game, the Play button is hidden.
 
-On Windows, Silo looks for the game in your Steam libraries. If you installed it from DVD or the GIANTS shop, click **Choose the game…** on the **Game** card and pick `FarmingSimulator2025.exe` in the folder the game is installed in. Silo checks that the game's `dataS.gar` is next to it, then the card says "Chosen in Silo", and **Play** starts the game directly, not through Steam. If the copy you choose is in a Steam library, Silo still starts it through Steam.
+On Windows, Silo looks for the game in your Steam libraries first. If it isn't there, Silo looks for the entry a DVD install adds to Windows' installed programs. When it finds one, the card says "Found in Windows' installed programs", and **Play** starts the game directly, not through Steam.
 
-If the file you chose goes missing later, for example on a drive you've unplugged, the **Game** card says so when you come back to Silo. Meanwhile Silo uses your Steam install, or, if you don't have one, **Play** says "The game you chose isn't there anymore" until you choose it again. **Use the Steam install** forgets your choice and goes back to finding the game in Steam.
+If Silo still doesn't find your copy, click **Choose the game…** on the **Game** card and pick `FarmingSimulator2025.exe` in the folder the game is installed in. Silo checks that the game's `dataS.gar` is next to it, then the card says "Chosen in Silo", and **Play** starts the game directly, not through Steam. A game you choose comes before any install Silo finds on its own. If the copy you choose is in a Steam library, Silo still starts it through Steam.
 
-![Settings, Mods folder, with the folder path, where it came from, and the Change button](../../assets/screens/help-mods-folder.png)
+If the file you chose goes missing later, for example on a drive you've unplugged, the **Game** card says so when you come back to Silo. Meanwhile Silo uses the install it finds on its own, in Steam or in Windows' installed programs, or, if there isn't one, **Play** says "The game you chose isn't there anymore" until you choose it again. **Use the Steam install** forgets your choice and goes back to the install Silo finds on its own.
+
+![Settings, Mods folder: the folder path, where it came from and the Change button, then the Game card with the game's install folder and Choose the game…](../../assets/screens/help-mods-folder.png)
 
 ## Changing the folder
 
@@ -51,7 +53,9 @@ Some players keep a second FS25 profile, a folder of its own with its own settin
 
 On the **Mods folder** card, the switch is **Launch FS25 with this folder's profile**. Silo turns it on by itself when the folder next to `mods` has the game's settings files, and you can turn it off or on. While it's on, Diagnose, the "last game ended unexpectedly" notice, savegames and game settings use that profile's files, and Silo doesn't offer to change your main profile's mods folder setting for it. A library archive can't be moved into a profile folder, the same as the game's own folder.
 
-This works on Windows only for now. On macOS and Linux, the card says why Silo can't start the game with the profile there yet, and **Play** starts your main profile.
+On Linux, this works with the native Steam: **Play** asks Steam to start the game through Proton with your profile folder. Steam asks you to confirm the launch options each time, and the card reminds you: choose **Continue**. With the Flatpak version of Steam, or when Silo can't tell which Steam library or Proton prefix starts the game, the switch is hidden and the card says why.
+
+On macOS, it isn't confirmed yet that the Mac version of the game supports a separate profile. The switch is hidden there, the card says why, and **Play** starts your main profile.
 
 ## If the folder goes missing
 
