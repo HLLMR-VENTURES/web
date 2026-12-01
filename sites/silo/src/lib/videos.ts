@@ -16,6 +16,8 @@ import findProblemMod from "../assets/videos/find-problem-mod.jpg";
 import mpCheck from "../assets/videos/mp-check.jpg";
 import organizeUndo from "../assets/videos/organize-undo.jpg";
 import lastRun from "../assets/videos/last-run.jpg";
+import modSets from "../assets/videos/mod-sets.jpg";
+import verifiedBuild from "../assets/videos/verified-build.jpg";
 
 export interface Video {
   /** YouTube video id. */
@@ -49,4 +51,6 @@ export const VIDEOS: Video[] = [
   { id: "VotfHpbL7F4", title: "Joining an FS25 server? Check your mods match first", thumb: mpCheck, short: true, help: "multiplayer" },
   { id: "VQcAW6x-cqA", title: "Organize your mods folder, and undo it any time", thumb: organizeUndo, short: true, help: "curation" },
   { id: "mvW8sMtDnz4", title: "Your FS25 crash log, read for you", thumb: lastRun, short: true, help: "crash-triage" },
+  { id: "Rw0KD6_rO-k", title: "A mod set for every FS25 save", thumb: modSets, short: true, help: "loadouts" },
+  { id: "H7BaruPLBco", title: "Check a mod against its published build", thumb: verifiedBuild, short: true, help: "provenance" },
 ];
