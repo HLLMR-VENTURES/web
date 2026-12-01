@@ -18,6 +18,8 @@ import organizeUndo from "../assets/videos/organize-undo.jpg";
 import lastRun from "../assets/videos/last-run.jpg";
 import modSets from "../assets/videos/mod-sets.jpg";
 import verifiedBuild from "../assets/videos/verified-build.jpg";
+import savegames from "../assets/videos/savegames.jpg";
+import modifiedBuild from "../assets/videos/modified-build.jpg";
 
 export interface Video {
   /** YouTube video id. */
@@ -53,4 +55,6 @@ export const VIDEOS: Video[] = [
   { id: "mvW8sMtDnz4", title: "Your FS25 crash log, read for you", thumb: lastRun, short: true, help: "crash-triage" },
   { id: "Rw0KD6_rO-k", title: "A mod set for every FS25 save", thumb: modSets, short: true, help: "loadouts" },
   { id: "H7BaruPLBco", title: "Check a mod against its published build", thumb: verifiedBuild, short: true, help: "provenance" },
+  { id: "QIUaRvVDg9w", title: "See which mods each save needs", thumb: savegames, short: true, help: "savegames" },
+  { id: "odLyhutbq8A", title: "See which files in a mod were changed", thumb: modifiedBuild, short: true, help: "provenance" },
 ];
