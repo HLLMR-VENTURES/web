@@ -82,8 +82,8 @@
 - id: help-mods-folder
   order: 15
   file: help-mods-folder.png
-  alt: "Settings, Mods folder: the folder Silo manages and Farming Simulator 25 loads mods from, with Open folder and Change, and where the game is installed."
-  appVersion: "1.0"
+  alt: "Settings, Mods folder: the folder Silo manages and Farming Simulator 25 loads mods from, with Open folder and Change, and the Game card with where the game is installed and Choose the game…"
+  appVersion: "1.0.8"
 - id: help-organize-preview
   order: 16
   file: help-organize-preview.png

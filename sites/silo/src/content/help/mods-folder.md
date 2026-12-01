@@ -11,7 +11,7 @@ By default FS25 reads `Documents\My Games\FarmingSimulator2025\mods`, but the ga
 
 ## Where to find it
 
-Open **Settings**, then **Mods folder**. The **Mods folder** card shows the folder Silo uses and where that choice came from: **FS25 default**, **Following FS25's setting** or **Chosen in Silo**, with "not available" added when the folder can't be reached. **Open folder** shows it in your file manager.
+Open **Settings**, then **Mods folder**. The **Mods folder** card shows the folder Silo uses and where that choice came from: **The game's default**, **Following the game's setting** or **Chosen in Silo**, with "not available" added when the folder can't be reached. **Open folder** shows it in your file manager.
 
 The **Game** card below it shows where Farming Simulator 25 is installed. If Silo can't find the game, the Play button is hidden.
 
@@ -21,7 +21,7 @@ If Silo still doesn't find your copy, click **Choose the game…** on the **Game
 
 If the file you chose goes missing later, for example on a drive you've unplugged, the **Game** card says so when you come back to Silo. Meanwhile Silo uses the install it finds on its own, in Steam or in Windows' installed programs, or, if there isn't one, **Play** says "The game you chose isn't there anymore" until you choose it again. **Use the Steam install** forgets your choice and goes back to the install Silo finds on its own.
 
-![Settings, Mods folder, with the folder path, where it came from, and the Change button](../../assets/screens/help-mods-folder.png)
+![Settings, Mods folder: the folder path, where it came from and the Change button, then the Game card with the game's install folder and Choose the game…](../../assets/screens/help-mods-folder.png)
 
 ## Changing the folder
 
