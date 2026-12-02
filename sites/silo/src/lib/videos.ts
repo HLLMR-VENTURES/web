@@ -20,6 +20,7 @@ import modSets from "../assets/videos/mod-sets.jpg";
 import verifiedBuild from "../assets/videos/verified-build.jpg";
 import savegames from "../assets/videos/savegames.jpg";
 import modifiedBuild from "../assets/videos/modified-build.jpg";
+import controlsMap from "../assets/videos/controls-map.jpg";
 
 export interface Video {
   /** YouTube video id. */
@@ -57,4 +58,5 @@ export const VIDEOS: Video[] = [
   { id: "H7BaruPLBco", title: "Check a mod against its published build", thumb: verifiedBuild, short: true, help: "provenance" },
   { id: "QIUaRvVDg9w", title: "See which mods each save needs", thumb: savegames, short: true, help: "savegames" },
   { id: "odLyhutbq8A", title: "See which files in a mod were changed", thumb: modifiedBuild, short: true, help: "provenance" },
+  { id: "FLr4mcTF5yc", title: "Every FS25 key binding on one page", thumb: controlsMap, short: true, help: "bindings" },
 ];
