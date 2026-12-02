@@ -41,7 +41,9 @@ Two maps never clash with each other, because only one of them loads. A map can 
 Some mods don't clash with any one other mod but together ask for more than the game has room for. The Straw Harvest and Pumps n' Hoses DLCs are the usual victims: they turn themselves off and close your save. Silo counts both limits before you play, using the base game, your installed DLCs and your active mods, including materials a mod adds from a script.
 
 - **Ground-pile slots** are the materials that can lie on the ground as piles. The base maps have 63. The base game already uses 48 to 51 of them, depending on the map, and the DLCs up to 5 more.
-- **Material types** are crops, feed, fertilizers, products and the like. The game supports 255. The base game uses 178 to 182 of them, and all the DLCs together bring that to about 230. Mods load after the DLCs, so when the game runs out, it's your mods' materials that go missing.
+- **Material types** are crops, feed, fertilizers, products and the like. FS25 supports 1023 from patch 1.25.1.0 on, and 255 before it. The base game uses 178 to 182 of them, and all the DLCs together bring that to about 230. Mods load after the DLCs, so when the game runs out, it's your mods' materials that go missing.
+
+Silo checks material types against the limit of the FS25 version you have installed. It reads the version from the game's install folder, or failing that from the last `log.txt`, and the explanation names the version and the limit it used. If Silo can't find a version, it uses the current game's limit, 1023.
 
 How sure Silo is decides the label:
 
