@@ -48,7 +48,7 @@ Each row in the first two groups has **Copy details**, which copies the name, co
 Some failures come from all your mods together, not from one of them. **Last run** explains two of them in plain words:
 
 - **The game ran out of ground-pile slots.** The game's own message is about the "maximum number of height types". Last run says how many the map has room for and, when the game reports it, what turned itself off and closed the save, such as Straw Harvest or Pumps n' Hoses.
-- **The game ran out of material types.** The game supports 255 and skipped the rest. Last run lists the materials it skipped, so you know which mods may not fully work.
+- **The game ran out of material types.** The game skipped every material past its limit: 1023 from patch 1.25.1.0 on, 255 before it. Last run gives the limit your game reported and lists the materials it skipped, so you know which mods may not fully work.
 
 Either way, [Conflicts](/help/conflicts/#ground-pile-slots-and-material-types) shows which mods use the most. Turn a few of those off, and Conflicts warns you before you play the next time.
 
