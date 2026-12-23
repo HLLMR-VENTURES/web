@@ -38,7 +38,7 @@ A mod that already has another copy in your mods folder (an unzipped folder of i
 These live in a mod's **⋯** menu in the Library (or right-click), in the **⋯** menu of its details, and, for several mods at once, in the selection bar.
 
 - **Favorite** marks the mods you reach for most. The **Favorites** chip shows only those.
-- **Hide** leaves a mod out of the list. Turn on **Hidden** in **Filters** to see hidden mods again. Hiding never parks or deletes a mod.
+- **Hide** leaves a mod out of the list. Turn on **Include hidden mods** in **Filters** to see hidden mods again. Hiding never parks or deletes a mod.
 - **Flag** is your own note that a mod is broken or not to be trusted. A flagged mod shows a **Flagged** badge, counts toward **Needs attention**, and has its own **Flagged** filter. It is separate from Silo's own checks.
 
 Each one is a toggle: the same menu says **Remove favorite**, **Unhide** or **Remove flag** to clear it.

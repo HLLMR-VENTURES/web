@@ -36,8 +36,10 @@ The line above the list sums things up, for example "Ready to play · 142 of 737
 
 - **All / Active / Parked** narrows the list to one side. Silo remembers it.
 - **Favorites** shows your favorites. **Needs attention** shows mods with a problem (can't load, conflict, modified, flagged) or an update.
-- **Filters** opens the rest: **Hidden** (show hidden mods too), **Flagged**, **In conflict**, **Has settings**, **Needs update**, **Maps**, **Script mods**, and a **Tag** picker once you've tagged something.
+- **Filters** opens the rest: **Include hidden mods**, **Flagged**, **In conflict**, **Has settings**, **Needs update**, **Maps**, **Script mods** and **Uses an exclusive slot**, then a **Tag** picker once you've tagged something and a **Source** picker once a mod has a source.
 - The category and sort menus sit above the toolbar. Sort by **Recently added**, **Name**, **Category**, **Size**, **Version** or **My rating**; the arrow flips the order.
+
+**Source** shows only the mods from one place: **ModHub**, **GitHub**, any other site you've saved a page from, listed by name, **Other sites** for all of those together (offered when there are two or more), or **Not specified** for mods with no source. It goes by the page saved under **Where you got it** in a mod's details (see [Mods from other websites](/help/updates/#mods-from-other-websites)), or by the linked GitHub repo when no page is saved. Each choice shows how many mods it covers. The picker appears once at least one mod has a saved page or a linked repo.
 
 Filters in effect show as chips under the toolbar. Each chip's ✕ removes it, and **Clear filters** removes them all.
 
